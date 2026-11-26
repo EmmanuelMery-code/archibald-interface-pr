@@ -1,0 +1,9 @@
+﻿# Fichiers de données : jamais versionnés
+*.json
+*.xlsx
+*.xls
+*.xlsm
+
+# Python
+__pycache__/
+*.pyc
